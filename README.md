@@ -4,7 +4,7 @@ Read-only tracker for Silent Hill 2 Remake (UE5 GVAS `.sav`) ending points.
 
 ## Setup (local venv, inside this folder)
 ```powershell
-cd sh2_ending_tracker
+cd sh2-remake-ending-tracker
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 ```
