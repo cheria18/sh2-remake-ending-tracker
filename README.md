@@ -2,6 +2,11 @@
 
 Read-only tracker for Silent Hill 2 Remake (UE5 GVAS `.sav`) ending points.
 
+- **Download (Windows `.exe`):** [GitHub Releases](https://github.com/cheria18/sh2-remake-ending-tracker/releases) | [Nexus Mods](https://www.nexusmods.com/silenthill2/mods/490)
+
+<img width="2742" height="1472" alt="title" src="https://github.com/user-attachments/assets/b54f0f17-31b6-4b8c-889c-5ae3d24e35a1" />
+
+
 ## Setup (local venv, inside this folder)
 ```powershell
 cd sh2-remake-ending-tracker
