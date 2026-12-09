@@ -1,0 +1,11 @@
+.venv/
+.tmp/
+.pip_cache/
+.pycache/
+.pytest_cache/
+__pycache__/
+build/
+dist/
+scratch/
+*.pyc
+*.pyo
