@@ -1,11 +1,33 @@
-.venv/
+# C++ / MSVC build artifacts
+cpp/build/
+build/
+dist/
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.zip
+
+# IDE & temporary files
+.vs/
+.vscode/
 .tmp/
+scratch/
+
+# Local game saves (never commit personal saves)
+*.sav
+
+# Legacy Python / Nuitka artifacts
+.venv/
 .pip_cache/
 .pycache/
 .pytest_cache/
 __pycache__/
-build/
-dist/
-scratch/
+.nuitka_cache/
+dist_nuitka/
+build_nuitka.bat
 *.pyc
 *.pyo
